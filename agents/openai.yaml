@@ -1,0 +1,7 @@
+interface:
+  display_name: "Candidate Copilot"
+  short_description: "求职 Skill 工作区与流程文档"
+  default_prompt: "Use $candidate-copilot to work on the Candidate Copilot Skill workspace, following SPEC.md and the relevant docs in skills/."
+
+policy:
+  allow_implicit_invocation: true

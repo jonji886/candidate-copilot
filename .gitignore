@@ -1,0 +1,8 @@
+# 本地私有数据与运行时产物
+jobs/*
+!jobs/.gitkeep
+runtime/reports/*
+!runtime/reports/.gitkeep
+
+# 系统文件
+.DS_Store
